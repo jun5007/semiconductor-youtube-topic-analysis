@@ -1,0 +1,3 @@
+﻿number_of_topics,number_of_outliers,outlier_ratio,largest_topic_ratio,smallest_topic_size,median_topic_size,average_topic_size,variant,company_keyword_share_top10,elapsed_seconds
+25,1686,0.3493576460837132,0.08495648570244509,30,81.0,125.6,A_original,0.028,111.8
+25,1509,0.31268130957314544,0.12329050973891421,30,75.0,132.68,B_company_masked,0.0,71.0

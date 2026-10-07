@@ -1,0 +1,27 @@
+﻿topic_id,llm_label,llm_raw_output,llm_candidate_labels,llm_selected_candidate_number,label_generation_mode,label_word_count,label_input_similarity,label_review_needed,llm_model
+0,주식·주가 관심,1,주식·주가 관심 | 주식 관련 이용자 반응 | 주식·주가 논의,1,constrained_llm_selection,2,0.6810888051986694,False,Qwen/Qwen2.5-1.5B-Instruct
+1,일본·전기 관심,1,일본·전기 관심 | 일본 관련 이용자 반응 | 일본·전기 논의,1,constrained_llm_selection,2,0.5620753765106201,False,Qwen/Qwen2.5-1.5B-Instruct
+2,감사·드리 관심,1,감사·드리 관심 | 감사 관련 이용자 반응 | 감사·드리 논의,1,constrained_llm_selection,2,0.511745035648346,False,Qwen/Qwen2.5-1.5B-Instruct
+3,tsmc·엔비디아 관심,1,tsmc·엔비디아 관심 | tsmc 관련 이용자 반응 | tsmc·엔비디아 논의,1,constrained_llm_selection,2,0.5380992889404297,False,Qwen/Qwen2.5-1.5B-Instruct
+4,이재용·회장 관심,1,이재용·회장 관심 | 이재용 관련 이용자 반응 | 이재용·회장 논의,1,constrained_llm_selection,2,0.6788350343704224,False,Qwen/Qwen2.5-1.5B-Instruct
+5,노조·성과급 관심,1,노조·성과급 관심 | 노조 관련 이용자 반응 | 노조·성과급 논의,1,constrained_llm_selection,2,0.5677491426467896,False,Qwen/Qwen2.5-1.5B-Instruct
+6,관세·미국 관심,1,관세·미국 관심 | 관세 관련 이용자 반응 | 관세·미국 논의,1,constrained_llm_selection,2,0.6718218326568604,False,Qwen/Qwen2.5-1.5B-Instruct
+7,미국·전쟁 관심,1,미국·전쟁 관심 | 미국 관련 이용자 반응 | 미국·전쟁 논의,1,constrained_llm_selection,2,0.5599867701530457,False,Qwen/Qwen2.5-1.5B-Instruct
+8,며느리·자식 관심,1,며느리·자식 관심 | 며느리 관련 이용자 반응 | 며느리·자식 논의,1,constrained_llm_selection,2,0.47415557503700256,False,Qwen/Qwen2.5-1.5B-Instruct
+9,소리 관련 이용자 반응,2,소리·책임 관심 | 소리 관련 이용자 반응 | 소리·책임 논의,2,constrained_llm_selection,4,0.409707635641098,False,Qwen/Qwen2.5-1.5B-Instruct
+10,삼전·이순신 관심,1,삼전·이순신 관심 | 삼전 관련 이용자 반응 | 삼전·이순신 논의,1,constrained_llm_selection,2,0.6467400789260864,False,Qwen/Qwen2.5-1.5B-Instruct
+11,하이닉스·sk 관심,1,하이닉스·sk 관심 | 하이닉스 관련 이용자 반응 | 하이닉스·sk 논의,1,constrained_llm_selection,2,0.6419510841369629,False,Qwen/Qwen2.5-1.5B-Instruct
+12,직진·전자 관심,1,직진·전자 관심 | 직진 관련 이용자 반응 | 직진·전자 논의,1,constrained_llm_selection,2,0.4729296863079071,False,Qwen/Qwen2.5-1.5B-Instruct
+13,뉴스·언론 관심,1,뉴스·언론 관심 | 뉴스 관련 이용자 반응 | 뉴스·언론 논의,1,constrained_llm_selection,2,0.6384320259094238,False,Qwen/Qwen2.5-1.5B-Instruct
+14,삼성전자·매수 관심,1,삼성전자·매수 관심 | 삼성전자 관련 이용자 반응 | 삼성전자·매수 논의,1,constrained_llm_selection,2,0.7372032403945923,False,Qwen/Qwen2.5-1.5B-Instruct
+15,역전·인생 관심,1,역전·인생 관심 | 역전 관련 이용자 반응 | 역전·인생 논의,1,constrained_llm_selection,2,0.5323094129562378,False,Qwen/Qwen2.5-1.5B-Instruct
+16,삼성전자·대한민국 관심,1,삼성전자·대한민국 관심 | 삼성전자 관련 이용자 반응 | 삼성전자·대한민국 논의,1,constrained_llm_selection,2,0.6457575559616089,False,Qwen/Qwen2.5-1.5B-Instruct
+17,건물주·전원주 관심,1,건물주·전원주 관심 | 건물주 관련 이용자 반응 | 건물주·전원주 논의,1,constrained_llm_selection,2,0.56245356798172,False,Qwen/Qwen2.5-1.5B-Instruct
+18,삼성·갤럭시 관심,1,삼성·갤럭시 관심 | 삼성 관련 이용자 반응 | 삼성·갤럭시 논의,1,constrained_llm_selection,2,0.5709741711616516,False,Qwen/Qwen2.5-1.5B-Instruct
+19,우선주·배당 관심,1,우선주·배당 관심 | 우선주 관련 이용자 반응 | 우선주·배당 논의,1,constrained_llm_selection,2,0.7346944808959961,False,Qwen/Qwen2.5-1.5B-Instruct
+20,뉴스·폭락 관심,1. �,뉴스·폭락 관심 | 뉴스 관련 이용자 반응 | 뉴스·폭락 논의,1,constrained_llm_selection,2,0.7027530670166016,False,Qwen/Qwen2.5-1.5B-Instruct
+21,나라·기업 관심,1,나라·기업 관심 | 나라 관련 이용자 반응 | 나라·기업 논의,1,constrained_llm_selection,2,0.5923976302146912,False,Qwen/Qwen2.5-1.5B-Instruct
+22,던지·흔들 관심,1,던지·흔들 관심 | 던지 관련 이용자 반응 | 던지·흔들 논의,1,constrained_llm_selection,2,0.5348572731018066,False,Qwen/Qwen2.5-1.5B-Instruct
+23,이재명 관련 이용자 반응,2,이재명·대통령 관심 | 이재명 관련 이용자 반응 | 이재명·대통령 논의,2,constrained_llm_selection,4,0.4719943404197693,False,Qwen/Qwen2.5-1.5B-Instruct
+24,선거·투표 관심,1,선거·투표 관심 | 선거 관련 이용자 반응 | 선거·투표 논의,1,constrained_llm_selection,2,0.5316047668457031,False,Qwen/Qwen2.5-1.5B-Instruct
+25,올바르·어떠 관심,1,올바르·어떠 관심 | 올바르 관련 이용자 반응 | 올바르·어떠 논의,1,constrained_llm_selection,2,0.4936380982398987,False,Qwen/Qwen2.5-1.5B-Instruct

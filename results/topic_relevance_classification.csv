@@ -1,0 +1,27 @@
+﻿topic_id,relevance_class,research_relevance,classification_basis,documents_removed
+0,market_general,medium,"c-TF-IDF·KeyBERT 일치어: 매도, 매수, 오르, 주가, 주식, 코스피, 투자, 하락; 대표 댓글 5개 참조",False
+1,industry_technology,medium,"c-TF-IDF·KeyBERT 일치어: 공장, 원전, 일본, 전력, 최태원; 대표 댓글 5개 참조",False
+2,youtube_interaction,low,"c-TF-IDF·KeyBERT 일치어: 감사, 강의, 교수, 구독, 도움, 설명, 투자; 대표 댓글 5개 참조",False
+3,research_core,high,"c-TF-IDF·KeyBERT 일치어: ai, gpu, hbm, tsmc, 메모리, 반도체, 설계, 엔비디아; 대표 댓글 5개 참조",False
+4,company_support,low,이재용·회장·삼성·응원·자랑; 대표 댓글에서 기업/경영진 지지 확인 (Topic 2와 구분),False
+5,company_management,medium,"c-TF-IDF·KeyBERT 일치어: 노조, 성과급, 주주, 직원, 투자, 파업; 대표 댓글 5개 참조",False
+6,research_core,high,"c-TF-IDF·KeyBERT 일치어: hbm, tsmc, 공장, 관세, 메모리, 미국, 반도체, 트럼프; 대표 댓글 5개 참조",False
+7,policy_geopolitics,medium,"c-TF-IDF·KeyBERT 일치어: 국가, 국민, 나라, 대통령, 동맹, 미국, 전쟁, 중국; 대표 댓글 5개 참조",False
+8,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+9,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+10,industry_technology,medium,c-TF-IDF·KeyBERT 일치어: hbm; 대표 댓글 5개 참조,False
+11,research_core,high,"c-TF-IDF·KeyBERT 일치어: hbm, 오르, 주식; 대표 댓글 5개 참조",False
+12,other,low,c-TF-IDF·KeyBERT 일치어: 투자; 대표 댓글 5개 참조,False
+13,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+14,research_core,high,"c-TF-IDF·KeyBERT 일치어: hbm, 매수, 주가; 대표 댓글 5개 참조",False
+15,other,low,c-TF-IDF·KeyBERT 일치어: 오르; 대표 댓글 5개 참조,False
+16,other,low,c-TF-IDF·KeyBERT 일치어: 감사; 대표 댓글 5개 참조,False
+17,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+18,industry_technology,medium,"c-TF-IDF·KeyBERT 일치어: hbm, tsmc; 대표 댓글 5개 참조",False
+19,market_general,medium,"c-TF-IDF·KeyBERT 일치어: 배당, 상승, 오르, 우선주; 대표 댓글 5개 참조",False
+20,market_general,medium,"c-TF-IDF·KeyBERT 일치어: 오르, 조정, 주식, 폭락; 대표 댓글 5개 참조",False
+21,policy_geopolitics,medium,"c-TF-IDF·KeyBERT 일치어: 국가, 국민, 나라, 정부; 대표 댓글 5개 참조",False
+22,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+23,market_general,medium,"c-TF-IDF·KeyBERT 일치어: 대통령, 매수, 주식, 트럼프; 대표 댓글 5개 참조",False
+24,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False
+25,other,low,c-TF-IDF·KeyBERT 일치어: 명확한 규칙 일치어 없음; 대표 댓글 5개 참조,False

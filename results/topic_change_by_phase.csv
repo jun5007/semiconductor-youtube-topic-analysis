@@ -1,0 +1,319 @@
+﻿company,topic_id,topic_label,from_phase,to_phase,from_ratio,to_ratio,change_percentage_point,denominator_type
+Samsung,0,주가·매매 및 투자 반응,Phase1,Phase2,0.2552204176334107,0.09090909090909091,-16.43113267243198,clustered_excluding_outlier
+Samsung,0,주가·매매 및 투자 반응,Phase2,Phase3,0.09090909090909091,0.12571428571428572,3.4805194805194812,clustered_excluding_outlier
+Samsung,0,주가·매매 및 투자 반응,Phase3,Phase4,0.12571428571428572,0.26666666666666666,14.095238095238095,clustered_excluding_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase1,Phase2,0.004640371229698376,0.018995929443690638,1.4355558213992263,clustered_excluding_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase2,Phase3,0.018995929443690638,0.011428571428571429,-0.756735801511921,clustered_excluding_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase3,Phase4,0.011428571428571429,0.007407407407407408,-0.4021164021164021,clustered_excluding_outlier
+Samsung,2,영상 시청·감사 반응,Phase1,Phase2,0.10672853828306264,0.05563093622795115,-5.109760205511149,clustered_excluding_outlier
+Samsung,2,영상 시청·감사 반응,Phase2,Phase3,0.05563093622795115,0.06571428571428571,1.008334948633456,clustered_excluding_outlier
+Samsung,2,영상 시청·감사 반응,Phase3,Phase4,0.06571428571428571,0.25925925925925924,19.35449735449735,clustered_excluding_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase1,Phase2,0.09048723897911833,0.10176390773405698,1.1276668754938657,clustered_excluding_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase2,Phase3,0.10176390773405698,0.09428571428571429,-0.747819344834269,clustered_excluding_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase3,Phase4,0.09428571428571429,0.06666666666666667,-2.7619047619047628,clustered_excluding_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase1,Phase2,0.037122969837587005,0.20759837177747625,17.047540193988926,clustered_excluding_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase2,Phase3,0.20759837177747625,0.054285714285714284,-15.331265749176199,clustered_excluding_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase3,Phase4,0.054285714285714284,0.02962962962962963,-2.465608465608465,clustered_excluding_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase1,Phase2,0.013921113689095127,0.11261872455902307,9.869761086992794,clustered_excluding_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase2,Phase3,0.11261872455902307,0.10285714285714286,-0.9761581701880212,clustered_excluding_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase3,Phase4,0.10285714285714286,0.022222222222222223,-8.063492063492063,clustered_excluding_outlier
+Samsung,6,미국 반도체 관세 우려,Phase1,Phase2,0.01160092807424594,0.008141112618724558,-0.34598154555213806,clustered_excluding_outlier
+Samsung,6,미국 반도체 관세 우려,Phase2,Phase3,0.008141112618724558,0.0,-0.8141112618724559,clustered_excluding_outlier
+Samsung,6,미국 반도체 관세 우려,Phase3,Phase4,0.0,0.007407407407407408,0.7407407407407408,clustered_excluding_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase1,Phase2,0.016241299303944315,0.024423337856173677,0.8182038552229363,clustered_excluding_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase2,Phase3,0.024423337856173677,0.008571428571428572,-1.5851909284745107,clustered_excluding_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase3,Phase4,0.008571428571428572,0.0,-0.8571428571428572,clustered_excluding_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase1,Phase2,0.027842227378190254,0.009497964721845319,-1.8344262656344936,clustered_excluding_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase2,Phase3,0.009497964721845319,0.005714285714285714,-0.3783679007559605,clustered_excluding_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase3,Phase4,0.005714285714285714,0.014814814814814815,0.9100529100529102,clustered_excluding_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase1,Phase2,0.03480278422273782,0.052917232021709636,1.8114447798971818,clustered_excluding_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase2,Phase3,0.052917232021709636,0.08857142857142856,3.565419654971893,clustered_excluding_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase3,Phase4,0.08857142857142856,0.02962962962962963,-5.894179894179893,clustered_excluding_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase1,Phase2,0.03248259860788863,0.050203527815468114,1.7720929207579486,clustered_excluding_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase2,Phase3,0.050203527815468114,0.08285714285714285,3.2653615041674735,clustered_excluding_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase3,Phase4,0.08285714285714285,0.0962962962962963,1.3439153439153446,clustered_excluding_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase1,Phase2,0.016241299303944315,0.017639077340569877,0.13977780366255627,clustered_excluding_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase2,Phase3,0.017639077340569877,0.045714285714285714,2.807520837371584,clustered_excluding_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase3,Phase4,0.045714285714285714,0.007407407407407408,-3.8306878306878303,clustered_excluding_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase1,Phase2,0.03248259860788863,0.025780189959294438,-0.6702408648594192,clustered_excluding_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase2,Phase3,0.025780189959294438,0.05142857142857143,2.564838146927699,clustered_excluding_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase3,Phase4,0.05142857142857143,0.007407407407407408,-4.402116402116402,clustered_excluding_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase1,Phase2,0.013921113689095127,0.035278154681139755,2.135704099204463,clustered_excluding_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase2,Phase3,0.035278154681139755,0.014285714285714285,-2.099244039542547,clustered_excluding_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase3,Phase4,0.014285714285714285,0.037037037037037035,2.2751322751322753,clustered_excluding_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase1,Phase2,0.06496519721577726,0.021709633649932156,-4.32555635658451,clustered_excluding_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase2,Phase3,0.021709633649932156,0.04285714285714286,2.11475092072107,clustered_excluding_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase3,Phase4,0.04285714285714286,0.022222222222222223,-2.0634920634920633,clustered_excluding_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase1,Phase2,0.025522041763341066,0.033921302578018994,0.8399260814677928,clustered_excluding_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase2,Phase3,0.033921302578018994,0.04285714285714286,0.8935840279123863,clustered_excluding_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase3,Phase4,0.04285714285714286,0.022222222222222223,-2.0634920634920633,clustered_excluding_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase1,Phase2,0.02320185614849188,0.028493894165535955,0.5292038017044077,clustered_excluding_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase2,Phase3,0.028493894165535955,0.04285714285714286,1.4363248691606902,clustered_excluding_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase3,Phase4,0.04285714285714286,0.044444444444444446,0.15873015873015886,clustered_excluding_outlier
+Samsung,17,장기투자·자산증식 기대,Phase1,Phase2,0.06496519721577726,0.0027137042062415195,-6.225149300953574,clustered_excluding_outlier
+Samsung,17,장기투자·자산증식 기대,Phase2,Phase3,0.0027137042062415195,0.008571428571428572,0.5857724365187053,clustered_excluding_outlier
+Samsung,17,장기투자·자산증식 기대,Phase3,Phase4,0.008571428571428572,0.007407407407407408,-0.11640211640211642,clustered_excluding_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase1,Phase2,0.02320185614849188,0.017639077340569877,-0.5562778807922001,clustered_excluding_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase2,Phase3,0.017639077340569877,0.02857142857142857,1.0932351230858692,clustered_excluding_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase3,Phase4,0.02857142857142857,0.014814814814814815,-1.3756613756613756,clustered_excluding_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase1,Phase2,0.04640371229698376,0.0067842605156037995,-3.961945178137996,clustered_excluding_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase2,Phase3,0.0067842605156037995,0.03142857142857143,2.4644310912967633,clustered_excluding_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase3,Phase4,0.03142857142857143,0.0,-3.1428571428571432,clustered_excluding_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase1,Phase2,0.018561484918793503,0.016282225237449117,-0.2279259681344386,clustered_excluding_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase2,Phase3,0.016282225237449117,0.011428571428571429,-0.4853653808877688,clustered_excluding_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase3,Phase4,0.011428571428571429,0.0,-1.1428571428571428,clustered_excluding_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase1,Phase2,0.009280742459396751,0.018995929443690638,0.9715186984293886,clustered_excluding_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase2,Phase3,0.018995929443690638,0.002857142857142857,-1.6138786586547782,clustered_excluding_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase3,Phase4,0.002857142857142857,0.007407407407407408,0.4550264550264551,clustered_excluding_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase1,Phase2,0.0069605568445475635,0.009497964721845319,0.25374078772977554,clustered_excluding_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase2,Phase3,0.009497964721845319,0.008571428571428572,-0.09265361504167471,clustered_excluding_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase3,Phase4,0.008571428571428572,0.014814814814814815,0.6243386243386243,clustered_excluding_outlier
+Samsung,23,이재명 관련 정치 반응,Phase1,Phase2,0.009280742459396751,0.012211668928086838,0.2930926468690087,clustered_excluding_outlier
+Samsung,23,이재명 관련 정치 반응,Phase2,Phase3,0.012211668928086838,0.002857142857142857,-0.9354526070943981,clustered_excluding_outlier
+Samsung,23,이재명 관련 정치 반응,Phase3,Phase4,0.002857142857142857,0.0,-0.2857142857142857,clustered_excluding_outlier
+Samsung,24,선거·투표 관련 반응,Phase1,Phase2,0.0069605568445475635,0.008141112618724558,0.11805557741769948,clustered_excluding_outlier
+Samsung,24,선거·투표 관련 반응,Phase2,Phase3,0.008141112618724558,0.02,1.1858887381275443,clustered_excluding_outlier
+Samsung,24,선거·투표 관련 반응,Phase3,Phase4,0.02,0.014814814814814815,-0.5185185185185185,clustered_excluding_outlier
+Samsung,25,기타 비정형 의견,Phase1,Phase2,0.0069605568445475635,0.012211668928086838,0.5251112083539275,clustered_excluding_outlier
+Samsung,25,기타 비정형 의견,Phase2,Phase3,0.012211668928086838,0.005714285714285714,-0.6497383213801124,clustered_excluding_outlier
+Samsung,25,기타 비정형 의견,Phase3,Phase4,0.005714285714285714,0.0,-0.5714285714285714,clustered_excluding_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase1,Phase2,0.16842105263157894,0.16363636363636364,-0.4784688995215308,clustered_excluding_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase2,Phase3,0.16363636363636364,0.08227848101265822,-8.135788262370541,clustered_excluding_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase3,Phase4,0.08227848101265822,0.058519793459552494,-2.375868755310573,clustered_excluding_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase1,Phase2,0.031578947368421054,0.024242424242424242,-0.7336523125996811,clustered_excluding_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase2,Phase3,0.024242424242424242,0.3987341772151899,37.44917529727657,clustered_excluding_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase3,Phase4,0.3987341772151899,0.3442340791738382,-5.45000980413517,clustered_excluding_outlier
+SKHynix,2,영상 시청·감사 반응,Phase1,Phase2,0.02736842105263158,0.4121212121212121,38.47527910685805,clustered_excluding_outlier
+SKHynix,2,영상 시청·감사 반응,Phase2,Phase3,0.4121212121212121,0.15822784810126583,-25.389336401994626,clustered_excluding_outlier
+SKHynix,2,영상 시청·감사 반응,Phase3,Phase4,0.15822784810126583,0.04819277108433735,-11.003507701692849,clustered_excluding_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase1,Phase2,0.04631578947368421,0.024242424242424242,-2.207336523125997,clustered_excluding_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase2,Phase3,0.024242424242424242,0.006329113924050633,-1.791331031837361,clustered_excluding_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase3,Phase4,0.006329113924050633,0.03614457831325301,2.9815464389202377,clustered_excluding_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase1,Phase2,0.010526315789473684,0.0,-1.0526315789473684,clustered_excluding_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase2,Phase3,0.0,0.00949367088607595,0.949367088607595,clustered_excluding_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase3,Phase4,0.00949367088607595,0.0034423407917383822,-0.6051330094337568,clustered_excluding_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase1,Phase2,0.008421052631578947,0.048484848484848485,4.006379585326954,clustered_excluding_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase2,Phase3,0.048484848484848485,0.04746835443037975,-0.10164940544687348,clustered_excluding_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase3,Phase4,0.04746835443037975,0.04819277108433735,0.07244166539576019,clustered_excluding_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase1,Phase2,0.1705263157894737,0.0,-17.05263157894737,clustered_excluding_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase2,Phase3,0.0,0.00949367088607595,0.949367088607595,clustered_excluding_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase3,Phase4,0.00949367088607595,0.12048192771084337,11.098825682476743,clustered_excluding_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase1,Phase2,0.061052631578947365,0.006060606060606061,-5.499202551834131,clustered_excluding_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase2,Phase3,0.006060606060606061,0.028481012658227847,2.2420406597621785,clustered_excluding_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase3,Phase4,0.028481012658227847,0.1566265060240964,12.814549336586856,clustered_excluding_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase1,Phase2,0.24,0.01818181818181818,-22.18181818181818,clustered_excluding_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase2,Phase3,0.01818181818181818,0.0189873417721519,0.08055235903337184,clustered_excluding_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase3,Phase4,0.0189873417721519,0.013769363166953529,-0.521797860519837,clustered_excluding_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase1,Phase2,0.02526315789473684,0.03636363636363636,1.110047846889952,clustered_excluding_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase2,Phase3,0.03636363636363636,0.04430379746835443,0.7940161104718069,clustered_excluding_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase3,Phase4,0.04430379746835443,0.0189328743545611,-2.537092311379333,clustered_excluding_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase1,Phase2,0.016842105263157894,0.024242424242424242,0.7400318979266348,clustered_excluding_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase2,Phase3,0.024242424242424242,0.028481012658227847,0.42385884158036047,clustered_excluding_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase3,Phase4,0.028481012658227847,0.024096385542168676,-0.4384627116059171,clustered_excluding_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase1,Phase2,0.04,0.09090909090909091,5.090909090909091,clustered_excluding_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase2,Phase3,0.09090909090909091,0.05379746835443038,-3.711162255466053,clustered_excluding_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase3,Phase4,0.05379746835443038,0.020654044750430294,-3.3143423604000093,clustered_excluding_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase1,Phase2,0.031578947368421054,0.01818181818181818,-1.3397129186602872,clustered_excluding_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase2,Phase3,0.01818181818181818,0.012658227848101266,-0.5523590333716916,clustered_excluding_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase3,Phase4,0.012658227848101266,0.0034423407917383822,-0.9215887056362884,clustered_excluding_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase1,Phase2,0.023157894736842106,0.01818181818181818,-0.49760765550239255,clustered_excluding_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase2,Phase3,0.01818181818181818,0.022151898734177215,0.39700805523590343,clustered_excluding_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase3,Phase4,0.022151898734177215,0.0189328743545611,-0.3219024379616114,clustered_excluding_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase1,Phase2,0.0,0.024242424242424242,2.4242424242424243,clustered_excluding_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase2,Phase3,0.024242424242424242,0.0031645569620253164,-2.1077867280398928,clustered_excluding_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase3,Phase4,0.0031645569620253164,0.0017211703958691911,-0.14433865661561254,clustered_excluding_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase1,Phase2,0.002105263157894737,0.012121212121212121,1.0015948963317385,clustered_excluding_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase2,Phase3,0.012121212121212121,0.00949367088607595,-0.26275412351361715,clustered_excluding_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase3,Phase4,0.00949367088607595,0.008605851979345954,-0.08878189067299952,clustered_excluding_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase1,Phase2,0.0,0.0,0.0,clustered_excluding_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase2,Phase3,0.0,0.0031645569620253164,0.31645569620253167,clustered_excluding_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase3,Phase4,0.0031645569620253164,0.0017211703958691911,-0.14433865661561254,clustered_excluding_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase1,Phase2,0.029473684210526315,0.0,-2.9473684210526314,clustered_excluding_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase2,Phase3,0.0,0.006329113924050633,0.6329113924050633,clustered_excluding_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase3,Phase4,0.006329113924050633,0.0017211703958691911,-0.4607943528181442,clustered_excluding_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase1,Phase2,0.01263157894736842,0.006060606060606061,-0.6570972886762361,clustered_excluding_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase2,Phase3,0.006060606060606061,0.0031645569620253164,-0.2896049098580744,clustered_excluding_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase3,Phase4,0.0031645569620253164,0.0034423407917383822,0.02777838297130658,clustered_excluding_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase1,Phase2,0.0,0.0,0.0,clustered_excluding_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase2,Phase3,0.0,0.0,0.0,clustered_excluding_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase3,Phase4,0.0,0.0034423407917383822,0.34423407917383825,clustered_excluding_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase1,Phase2,0.01263157894736842,0.006060606060606061,-0.6570972886762361,clustered_excluding_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase2,Phase3,0.006060606060606061,0.0031645569620253164,-0.2896049098580744,clustered_excluding_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase3,Phase4,0.0031645569620253164,0.0068846815834767644,0.37201246214514483,clustered_excluding_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase1,Phase2,0.008421052631578947,0.0,-0.8421052631578947,clustered_excluding_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase2,Phase3,0.0,0.00949367088607595,0.949367088607595,clustered_excluding_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase3,Phase4,0.00949367088607595,0.013769363166953529,0.42756922808775794,clustered_excluding_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase1,Phase2,0.00631578947368421,0.012121212121212121,0.5805422647527911,clustered_excluding_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase2,Phase3,0.012121212121212121,0.012658227848101266,0.05370157268891444,clustered_excluding_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase3,Phase4,0.012658227848101266,0.01549053356282272,0.2832305714721454,clustered_excluding_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase1,Phase2,0.00631578947368421,0.012121212121212121,0.5805422647527911,clustered_excluding_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase2,Phase3,0.012121212121212121,0.012658227848101266,0.05370157268891444,clustered_excluding_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase3,Phase4,0.012658227848101266,0.01549053356282272,0.2832305714721454,clustered_excluding_outlier
+SKHynix,24,선거·투표 관련 반응,Phase1,Phase2,0.002105263157894737,0.012121212121212121,1.0015948963317385,clustered_excluding_outlier
+SKHynix,24,선거·투표 관련 반응,Phase2,Phase3,0.012121212121212121,0.015822784810126583,0.37015726889144623,clustered_excluding_outlier
+SKHynix,24,선거·투표 관련 반응,Phase3,Phase4,0.015822784810126583,0.008605851979345954,-0.7216932830780629,clustered_excluding_outlier
+SKHynix,25,기타 비정형 의견,Phase1,Phase2,0.018947368421052633,0.030303030303030304,1.135566188197767,clustered_excluding_outlier
+SKHynix,25,기타 비정형 의견,Phase2,Phase3,0.030303030303030304,0.0,-3.0303030303030303,clustered_excluding_outlier
+SKHynix,25,기타 비정형 의견,Phase3,Phase4,0.0,0.0034423407917383822,0.34423407917383825,clustered_excluding_outlier
+Samsung,-1,Outlier,Phase1,Phase2,0.3689604685212299,0.3060263653483992,-6.293410317283065,all_valid_including_outlier
+Samsung,-1,Outlier,Phase2,Phase3,0.3060263653483992,0.3320610687022901,2.603470335389085,all_valid_including_outlier
+Samsung,-1,Outlier,Phase3,Phase4,0.3320610687022901,0.3112244897959184,-2.0836578906371694,all_valid_including_outlier
+Samsung,0,주가·매매 및 투자 반응,Phase1,Phase2,0.16105417276720352,0.06308851224105462,-9.79656605261489,all_valid_including_outlier
+Samsung,0,주가·매매 및 투자 반응,Phase2,Phase3,0.06308851224105462,0.08396946564885496,2.0880953407800344,all_valid_including_outlier
+Samsung,0,주가·매매 및 투자 반응,Phase3,Phase4,0.08396946564885496,0.1836734693877551,9.970400373890016,all_valid_including_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase1,Phase2,0.0029282576866764276,0.013182674199623353,1.0254416512946924,all_valid_including_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase2,Phase3,0.013182674199623353,0.007633587786259542,-0.5549086413363811,all_valid_including_outlier
+Samsung,1,공장 입지·전력 인프라 논의,Phase3,Phase4,0.007633587786259542,0.00510204081632653,-0.2531546969933012,all_valid_including_outlier
+Samsung,2,영상 시청·감사 반응,Phase1,Phase2,0.06734992679355783,0.038606403013182675,-2.874352378037516,all_valid_including_outlier
+Samsung,2,영상 시청·감사 반응,Phase2,Phase3,0.038606403013182675,0.04389312977099236,0.5286726757809689,all_valid_including_outlier
+Samsung,2,영상 시청·감사 반응,Phase3,Phase4,0.04389312977099236,0.17857142857142858,13.467829880043622,all_valid_including_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase1,Phase2,0.05710102489019034,0.07062146892655367,1.3520444036363335,all_valid_including_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase2,Phase3,0.07062146892655367,0.06297709923664122,-0.7644369689912458,all_valid_including_outlier
+Samsung,3,AI·HBM 및 반도체 경쟁력 논의,Phase3,Phase4,0.06297709923664122,0.04591836734693878,-1.7058731889702436,all_valid_including_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase1,Phase2,0.02342606149341142,0.1440677966101695,12.064173511675808,all_valid_including_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase2,Phase3,0.1440677966101695,0.03625954198473282,-10.780825462543667,all_valid_including_outlier
+Samsung,4,삼성·이재용 회장 지지 반응,Phase3,Phase4,0.03625954198473282,0.02040816326530612,-1.58513787194267,all_valid_including_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase1,Phase2,0.008784773060029283,0.07815442561205273,6.936965255202344,all_valid_including_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase2,Phase3,0.07815442561205273,0.06870229007633588,-0.9452135535716846,all_valid_including_outlier
+Samsung,5,노조·성과급 및 기업경영 논의,Phase3,Phase4,0.06870229007633588,0.015306122448979591,-5.339616762735629,all_valid_including_outlier
+Samsung,6,미국 반도체 관세 우려,Phase1,Phase2,0.007320644216691069,0.005649717514124294,-0.1670926702566775,all_valid_including_outlier
+Samsung,6,미국 반도체 관세 우려,Phase2,Phase3,0.005649717514124294,0.0,-0.5649717514124294,all_valid_including_outlier
+Samsung,6,미국 반도체 관세 우려,Phase3,Phase4,0.0,0.00510204081632653,0.5102040816326531,all_valid_including_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase1,Phase2,0.010248901903367497,0.01694915254237288,0.6700250639005385,all_valid_including_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase2,Phase3,0.01694915254237288,0.0057251908396946565,-1.1223961702678227,all_valid_including_outlier
+Samsung,7,미국·전쟁 및 지정학적 우려,Phase3,Phase4,0.0057251908396946565,0.0,-0.5725190839694656,all_valid_including_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase1,Phase2,0.017569546120058566,0.006591337099811676,-1.097820902024689,all_valid_including_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase2,Phase3,0.006591337099811676,0.003816793893129771,-0.27745432066819053,all_valid_including_outlier
+Samsung,8,전원주 가족·재산 관련 반응,Phase3,Phase4,0.003816793893129771,0.01020408163265306,0.638728773952329,all_valid_including_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase1,Phase2,0.021961932650073207,0.03672316384180791,1.4761231191734705,all_valid_including_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase2,Phase3,0.03672316384180791,0.05916030534351145,2.243714150170354,all_valid_including_outlier
+Samsung,9,영상 내용·발언에 대한 반응,Phase3,Phase4,0.05916030534351145,0.02040816326530612,-3.8752142078205334,all_valid_including_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase1,Phase2,0.020497803806734993,0.03483992467043315,1.4342120863698153,all_valid_including_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase2,Phase3,0.03483992467043315,0.05534351145038168,2.0503586779948533,all_valid_including_outlier
+Samsung,10,삼성전자 신고가·주가 상승 기대,Phase3,Phase4,0.05534351145038168,0.0663265306122449,1.0983019161863221,all_valid_including_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase1,Phase2,0.010248901903367497,0.01224105461393597,0.19921527105684728,all_valid_including_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase2,Phase3,0.01224105461393597,0.030534351145038167,1.8293296531102197,all_valid_including_outlier
+Samsung,11,SK하이닉스 주가·기업 관심,Phase3,Phase4,0.030534351145038167,0.00510204081632653,-2.5432310328711636,all_valid_including_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase1,Phase2,0.020497803806734993,0.017890772128060263,-0.26070316786747305,all_valid_including_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase2,Phase3,0.017890772128060263,0.03435114503816794,1.6460372910107677,all_valid_including_outlier
+Samsung,12,삼성전자 목표주가 상승 기대,Phase3,Phase4,0.03435114503816794,0.00510204081632653,-2.924910422184141,all_valid_including_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase1,Phase2,0.008784773060029283,0.02448210922787194,1.5697336167842655,all_valid_including_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase2,Phase3,0.02448210922787194,0.009541984732824428,-1.494012449504751,all_valid_including_outlier
+Samsung,13,뉴스·언론 보도에 대한 반응,Phase3,Phase4,0.009541984732824428,0.025510204081632654,1.5968219348808224,all_valid_including_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase1,Phase2,0.040995607613469986,0.015065913370998116,-2.5929694242471872,all_valid_including_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase2,Phase3,0.015065913370998116,0.02862595419847328,1.3560040827475166,all_valid_including_outlier
+Samsung,14,삼성전자 매수·실적 상승 기대,Phase3,Phase4,0.02862595419847328,0.015306122448979591,-1.331983174949369,all_valid_including_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase1,Phase2,0.016105417276720352,0.023540489642184557,0.7435072365464205,all_valid_including_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase2,Phase3,0.023540489642184557,0.02862595419847328,0.5085464556288725,all_valid_including_outlier
+Samsung,15,삼성전자 상승·인생역전 기대,Phase3,Phase4,0.02862595419847328,0.015306122448979591,-1.331983174949369,all_valid_including_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase1,Phase2,0.014641288433382138,0.01977401129943503,0.5132722866052892,all_valid_including_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase2,Phase3,0.01977401129943503,0.02862595419847328,0.8851942899038252,all_valid_including_outlier
+Samsung,16,삼성전자 지지·응원 반응,Phase3,Phase4,0.02862595419847328,0.030612244897959183,0.19862906994859014,all_valid_including_outlier
+Samsung,17,장기투자·자산증식 기대,Phase1,Phase2,0.040995607613469986,0.0018832391713747645,-3.9112368442095224,all_valid_including_outlier
+Samsung,17,장기투자·자산증식 기대,Phase2,Phase3,0.0018832391713747645,0.0057251908396946565,0.38419516683198923,all_valid_including_outlier
+Samsung,17,장기투자·자산증식 기대,Phase3,Phase4,0.0057251908396946565,0.00510204081632653,-0.06231500233681263,all_valid_including_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase1,Phase2,0.014641288433382138,0.01224105461393597,-0.24002338194461686,all_valid_including_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase2,Phase3,0.01224105461393597,0.019083969465648856,0.6842914851712887,all_valid_including_outlier
+Samsung,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase3,Phase4,0.019083969465648856,0.01020408163265306,-0.8879887832995795,all_valid_including_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase1,Phase2,0.029282576866764276,0.004708097928436911,-2.4574478938327364,all_valid_including_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase2,Phase3,0.004708097928436911,0.02099236641221374,1.628426848377683,all_valid_including_outlier
+Samsung,19,삼성전자 우선주·배당 관심,Phase3,Phase4,0.02099236641221374,0.0,-2.099236641221374,all_valid_including_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase1,Phase2,0.01171303074670571,0.011299435028248588,-0.04135957184571229,all_valid_including_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase2,Phase3,0.011299435028248588,0.007633587786259542,-0.3665847241989046,all_valid_including_outlier
+Samsung,20,뉴스 보도와 주가 하락 경계,Phase3,Phase4,0.007633587786259542,0.0,-0.7633587786259541,all_valid_including_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase1,Phase2,0.005856515373352855,0.013182674199623353,0.7326158826270498,all_valid_including_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase2,Phase3,0.013182674199623353,0.0019083969465648854,-1.1274277253058467,all_valid_including_outlier
+Samsung,21,국가·기업 관계 및 국내 기업 응원,Phase3,Phase4,0.0019083969465648854,0.00510204081632653,0.3193643869761645,all_valid_including_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase1,Phase2,0.004392386530014641,0.006591337099811676,0.2198950569797035,all_valid_including_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase2,Phase3,0.006591337099811676,0.0057251908396946565,-0.08661462601170199,all_valid_including_outlier
+Samsung,22,자극적인 투자 콘텐츠에 대한 반발,Phase3,Phase4,0.0057251908396946565,0.01020408163265306,0.4478890792958404,all_valid_including_outlier
+Samsung,23,이재명 관련 정치 반응,Phase1,Phase2,0.005856515373352855,0.00847457627118644,0.26180608978335856,all_valid_including_outlier
+Samsung,23,이재명 관련 정치 반응,Phase2,Phase3,0.00847457627118644,0.0019083969465648854,-0.6566179324621555,all_valid_including_outlier
+Samsung,23,이재명 관련 정치 반응,Phase3,Phase4,0.0019083969465648854,0.0,-0.19083969465648853,all_valid_including_outlier
+Samsung,24,선거·투표 관련 반응,Phase1,Phase2,0.004392386530014641,0.005649717514124294,0.12573309841096525,all_valid_including_outlier
+Samsung,24,선거·투표 관련 반응,Phase2,Phase3,0.005649717514124294,0.013358778625954198,0.7709061111829905,all_valid_including_outlier
+Samsung,24,선거·투표 관련 반응,Phase3,Phase4,0.013358778625954198,0.01020408163265306,-0.31546969933011376,all_valid_including_outlier
+Samsung,25,기타 비정형 의견,Phase1,Phase2,0.004392386530014641,0.00847457627118644,0.40821897411717994,all_valid_including_outlier
+Samsung,25,기타 비정형 의견,Phase2,Phase3,0.00847457627118644,0.003816793893129771,-0.465778237805667,all_valid_including_outlier
+Samsung,25,기타 비정형 의견,Phase3,Phase4,0.003816793893129771,0.0,-0.38167938931297707,all_valid_including_outlier
+SKHynix,-1,Outlier,Phase1,Phase2,0.38070404172099087,0.27312775330396477,-10.75762884170261,all_valid_including_outlier
+SKHynix,-1,Outlier,Phase2,Phase3,0.27312775330396477,0.32908704883227174,5.595929552830698,all_valid_including_outlier
+SKHynix,-1,Outlier,Phase3,Phase4,0.32908704883227174,0.2710163111668758,-5.807073766539594,all_valid_including_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase1,Phase2,0.10430247718383312,0.11894273127753303,1.4640254093699914,all_valid_including_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase2,Phase3,0.11894273127753303,0.055201698513800426,-6.374103276373261,all_valid_including_outlier
+SKHynix,0,주가·매매 및 투자 반응,Phase3,Phase4,0.055201698513800426,0.04265997490589712,-1.2541723607903308,all_valid_including_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase1,Phase2,0.01955671447196871,0.01762114537444934,-0.1935569097519369,all_valid_including_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase2,Phase3,0.01762114537444934,0.267515923566879,24.989477819242964,all_valid_including_outlier
+SKHynix,1,공장 입지·전력 인프라 논의,Phase3,Phase4,0.267515923566879,0.25094102885821834,-1.6574894708660637,all_valid_including_outlier
+SKHynix,2,영상 시청·감사 반응,Phase1,Phase2,0.01694915254237288,0.29955947136563876,28.261031882326588,all_valid_including_outlier
+SKHynix,2,영상 시청·감사 반응,Phase2,Phase3,0.29955947136563876,0.10615711252653928,-19.340235883909948,all_valid_including_outlier
+SKHynix,2,영상 시청·감사 반응,Phase3,Phase4,0.10615711252653928,0.03513174404015056,-7.102536848638871,all_valid_including_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase1,Phase2,0.028683181225554105,0.01762114537444934,-1.1062035851104763,all_valid_including_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase2,Phase3,0.01762114537444934,0.004246284501061571,-1.337486087338777,all_valid_including_outlier
+SKHynix,3,AI·HBM 및 반도체 경쟁력 논의,Phase3,Phase4,0.004246284501061571,0.026348808030112924,2.2102523529051354,all_valid_including_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase1,Phase2,0.00651890482398957,0.0,-0.651890482398957,all_valid_including_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase2,Phase3,0.0,0.006369426751592357,0.6369426751592357,all_valid_including_outlier
+SKHynix,4,삼성·이재용 회장 지지 반응,Phase3,Phase4,0.006369426751592357,0.002509410288582183,-0.3860016463010174,all_valid_including_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase1,Phase2,0.005215123859191656,0.03524229074889868,3.002716688970702,all_valid_including_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase2,Phase3,0.03524229074889868,0.03184713375796178,-0.33951569909368984,all_valid_including_outlier
+SKHynix,5,노조·성과급 및 기업경영 논의,Phase3,Phase4,0.03184713375796178,0.03513174404015056,0.32846102821887796,all_valid_including_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase1,Phase2,0.10560625814863103,0.0,-10.560625814863103,all_valid_including_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase2,Phase3,0.0,0.006369426751592357,0.6369426751592357,all_valid_including_outlier
+SKHynix,6,미국 반도체 관세 우려,Phase3,Phase4,0.006369426751592357,0.08782936010037641,8.145993334878405,all_valid_including_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase1,Phase2,0.03780964797913951,0.004405286343612335,-3.340436163552717,all_valid_including_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase2,Phase3,0.004405286343612335,0.01910828025477707,1.4702993911164735,all_valid_including_outlier
+SKHynix,7,미국·전쟁 및 지정학적 우려,Phase3,Phase4,0.01910828025477707,0.11417816813048934,9.506988787571228,all_valid_including_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase1,Phase2,0.14863102998696218,0.013215859030837005,-13.541517095612518,all_valid_including_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase2,Phase3,0.013215859030837005,0.012738853503184714,-0.047700552765229075,all_valid_including_outlier
+SKHynix,8,전원주 가족·재산 관련 반응,Phase3,Phase4,0.012738853503184714,0.010037641154328732,-0.2701212348855982,all_valid_including_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase1,Phase2,0.01564537157757497,0.02643171806167401,1.078634648409904,all_valid_including_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase2,Phase3,0.02643171806167401,0.029723991507430998,0.32922734457569885,all_valid_including_outlier
+SKHynix,9,영상 내용·발언에 대한 반응,Phase3,Phase4,0.029723991507430998,0.013801756587202008,-1.592223492022899,all_valid_including_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase1,Phase2,0.010430247718383311,0.01762114537444934,0.719089765606603,all_valid_including_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase2,Phase3,0.01762114537444934,0.01910828025477707,0.14871348803277284,all_valid_including_outlier
+SKHynix,10,삼성전자 신고가·주가 상승 기대,Phase3,Phase4,0.01910828025477707,0.01756587202007528,-0.15424082347017878,all_valid_including_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase1,Phase2,0.024771838331160364,0.06607929515418502,4.130745682302465,all_valid_including_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase2,Phase3,0.06607929515418502,0.036093418259023353,-2.998587689516167,all_valid_including_outlier
+SKHynix,11,SK하이닉스 주가·기업 관심,Phase3,Phase4,0.036093418259023353,0.015056461731493099,-2.1036956527530255,all_valid_including_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase1,Phase2,0.01955671447196871,0.013215859030837005,-0.6340855441131705,all_valid_including_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase2,Phase3,0.013215859030837005,0.008492569002123142,-0.47232900287138624,all_valid_including_outlier
+SKHynix,12,삼성전자 목표주가 상승 기대,Phase3,Phase4,0.008492569002123142,0.002509410288582183,-0.5983158713540959,all_valid_including_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase1,Phase2,0.014341590612777053,0.013215859030837005,-0.11257315819400479,all_valid_including_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase2,Phase3,0.013215859030837005,0.014861995753715499,0.16461367228784943,all_valid_including_outlier
+SKHynix,13,뉴스·언론 보도에 대한 반응,Phase3,Phase4,0.014861995753715499,0.013801756587202008,-0.10602391665134915,all_valid_including_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase1,Phase2,0.0,0.01762114537444934,1.762114537444934,all_valid_including_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase2,Phase3,0.01762114537444934,0.0021231422505307855,-1.5498003123918556,all_valid_including_outlier
+SKHynix,14,삼성전자 매수·실적 상승 기대,Phase3,Phase4,0.0021231422505307855,0.0012547051442910915,-0.08684371062396941,all_valid_including_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase1,Phase2,0.001303780964797914,0.00881057268722467,0.7506791722426756,all_valid_including_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase2,Phase3,0.00881057268722467,0.006369426751592357,-0.24411459356323134,all_valid_including_outlier
+SKHynix,15,삼성전자 상승·인생역전 기대,Phase3,Phase4,0.006369426751592357,0.006273525721455458,-0.009590103013689885,all_valid_including_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase1,Phase2,0.0,0.0,0.0,all_valid_including_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase2,Phase3,0.0,0.0021231422505307855,0.21231422505307856,all_valid_including_outlier
+SKHynix,16,삼성전자 지지·응원 반응,Phase3,Phase4,0.0021231422505307855,0.0012547051442910915,-0.08684371062396941,all_valid_including_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase1,Phase2,0.018252933507170794,0.0,-1.8252933507170794,all_valid_including_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase2,Phase3,0.0,0.004246284501061571,0.42462845010615713,all_valid_including_outlier
+SKHynix,17,장기투자·자산증식 기대,Phase3,Phase4,0.004246284501061571,0.0012547051442910915,-0.29915793567704796,all_valid_including_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase1,Phase2,0.007822685788787484,0.004405286343612335,-0.34173994451751494,all_valid_including_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase2,Phase3,0.004405286343612335,0.0021231422505307855,-0.22821440930815498,all_valid_including_outlier
+SKHynix,18,삼성·TSMC 경쟁 및 사업전략 논의,Phase3,Phase4,0.0021231422505307855,0.002509410288582183,0.03862680380513975,all_valid_including_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase1,Phase2,0.0,0.0,0.0,all_valid_including_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase2,Phase3,0.0,0.0,0.0,all_valid_including_outlier
+SKHynix,19,삼성전자 우선주·배당 관심,Phase3,Phase4,0.0,0.002509410288582183,0.2509410288582183,all_valid_including_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase1,Phase2,0.007822685788787484,0.004405286343612335,-0.34173994451751494,all_valid_including_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase2,Phase3,0.004405286343612335,0.0021231422505307855,-0.22821440930815498,all_valid_including_outlier
+SKHynix,20,뉴스 보도와 주가 하락 경계,Phase3,Phase4,0.0021231422505307855,0.005018820577164366,0.28956783266335806,all_valid_including_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase1,Phase2,0.005215123859191656,0.0,-0.5215123859191656,all_valid_including_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase2,Phase3,0.0,0.006369426751592357,0.6369426751592357,all_valid_including_outlier
+SKHynix,21,국가·기업 관계 및 국내 기업 응원,Phase3,Phase4,0.006369426751592357,0.010037641154328732,0.3668214402736375,all_valid_including_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase1,Phase2,0.003911342894393742,0.00881057268722467,0.4899229792830928,all_valid_including_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase2,Phase3,0.00881057268722467,0.008492569002123142,-0.03180036851015283,all_valid_including_outlier
+SKHynix,22,자극적인 투자 콘텐츠에 대한 반발,Phase3,Phase4,0.008492569002123142,0.011292346298619825,0.27997772964966827,all_valid_including_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase1,Phase2,0.003911342894393742,0.00881057268722467,0.4899229792830928,all_valid_including_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase2,Phase3,0.00881057268722467,0.008492569002123142,-0.03180036851015283,all_valid_including_outlier
+SKHynix,23,이재명 관련 정치 반응,Phase3,Phase4,0.008492569002123142,0.011292346298619825,0.27997772964966827,all_valid_including_outlier
+SKHynix,24,선거·투표 관련 반응,Phase1,Phase2,0.001303780964797914,0.00881057268722467,0.7506791722426756,all_valid_including_outlier
+SKHynix,24,선거·투표 관련 반응,Phase2,Phase3,0.00881057268722467,0.010615711252653927,0.18051385654292568,all_valid_including_outlier
+SKHynix,24,선거·투표 관련 반응,Phase3,Phase4,0.010615711252653927,0.006273525721455458,-0.4342185531198469,all_valid_including_outlier
+SKHynix,25,기타 비정형 의견,Phase1,Phase2,0.011734028683181226,0.022026431718061675,1.0292403034880448,all_valid_including_outlier
+SKHynix,25,기타 비정형 의견,Phase2,Phase3,0.022026431718061675,0.0,-2.2026431718061676,all_valid_including_outlier
+SKHynix,25,기타 비정형 의견,Phase3,Phase4,0.0,0.002509410288582183,0.2509410288582183,all_valid_including_outlier

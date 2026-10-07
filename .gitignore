@@ -1,0 +1,54 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local caches and model artifacts
+data/cache/
+models/
+*.joblib
+*.pkl
+*.bin
+
+# Raw API data and source market data: keep local only
+/data/youtube_video_candidates_expanded.csv
+/data/youtube_video_candidates.csv
+/data/youtube_candidate_manual_decisions.csv
+/data/youtube_comments_sample.csv
+/data/youtube_comments_raw.csv
+/data/youtube_comments_raw_recollected.csv
+/data/youtube_comments_processed.csv
+/data/youtube_comments_balanced.csv
+/data/youtube_comments_channel_capped.csv
+/stock/삼성전자.csv
+/stock/SK하이닉스.csv
+
+# Stock-derived outputs pending source and redistribution verification
+/assets/stock-price-overview.png
+/results/stock_phase_returns.csv
+/results/stock_topic_phase_table.csv
+
+# Results that contain verbatim user comments
+/results/topic_representative_comments.csv
+/results/topic_representation_comparison.csv
+/results/insight_evidence_table.csv
+/results/comments_with_topics.csv
+
+# Local portfolio planning and duplicate source figures
+/PROFILE_FEATURED_PROJECT_SUMMARY.md
+/figures/
+
+# Original course-submission artifacts kept locally
+/assignment2_samsung_skhynix_bertopic.ipynb
+/report.md
+/README_제출파일설명.md
+
+# Archives and temporary files
+*.zip
+*.7z
+*.tmp
+.tmp*/
