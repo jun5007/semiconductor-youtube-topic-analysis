@@ -6,6 +6,18 @@ This text analytics project was completed for LLM Assignment #2 in the Departmen
 
 > This repository layout is a `PORTFOLIO_REFACTORED_VERSION` based on the submitted course project. Raw comments and stock CSV files are not included because their redistribution conditions and source documentation require further review. The repository therefore does not claim exact end-to-end reproduction without the original local data.
 
+## 30-Second Summary
+
+| Question | Answer and public evidence |
+|---|---|
+| What did I analyze? | 4,826 YouTube comments, yielding 26 topics and company-by-phase comparisons |
+| Key decision | Compared eight UMAP/HDBSCAN settings using topic count and interpretability as well as outlier rate |
+| Human review | Checked LLM-suggested labels against keywords and representative comments |
+| Inspectable outputs | [Topic sizes](./assets/topic-size-distribution.png) · [Company-by-phase shares](./assets/company-phase-topic-heatmap.png) |
+| Reproduction boundary | Raw comments and stock inputs are not public; the historical run is not fully reproducible here |
+
+Shares use comments assigned to non-outlier topics. Concurrent topic and price changes do not establish causality.
+
 ## Problem and Assignment Goal
 
 The assignment required collecting at least 1,000 Korean social-media texts and building a pipeline that could uncover and interpret latent topics through:
