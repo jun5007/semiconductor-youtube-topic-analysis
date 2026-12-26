@@ -2,7 +2,7 @@
 
 # YouTube Topic Analysis of Samsung Electronics and SK Hynix
 
-This text analytics project was completed for LLM Assignment #2 in the Department of AI and Big Data at Soonchunhyang University. I collected Korean YouTube comments related to Samsung Electronics and SK Hynix through the official YouTube Data API v3, processed the text, and built a topic-modeling pipeline with Sentence Transformers, UMAP, HDBSCAN, and BERTopic. I then compared topic shares across the two companies and four stock-market phases, using an open-source LLM only to propose label candidates before human review.
+This **individual project** was completed for LLM Assignment #2 in the Department of AI and Big Data at Soonchunhyang University. I collected Korean YouTube comments related to Samsung Electronics and SK Hynix through the official YouTube Data API v3, processed the text, and built a topic-modeling pipeline with Sentence Transformers, UMAP, HDBSCAN, and BERTopic. I then compared topic shares across the two companies and four stock-market phases, using an open-source LLM only to propose label candidates before human review.
 
 > This repository layout is a `PORTFOLIO_REFACTORED_VERSION` based on the submitted course project. Raw comments and stock CSV files are not included because their redistribution conditions and source documentation require further review. The repository therefore does not claim exact end-to-end reproduction without the original local data.
 
@@ -75,8 +75,6 @@ The primary fields were `company`, `phase`, `video_id`, `comment_id`, `comment_t
 - **Topic modeling:** BERTopic, UMAP, HDBSCAN, c-TF-IDF, KeyBERTInspired
 - **LLM-assisted labeling:** `Qwen/Qwen2.5-1.5B-Instruct` for candidate selection, followed by human review
 - **Visualization:** Matplotlib, Seaborn, Plotly
-
-For a concise profile entry, the recommended six technologies are `Python`, `YouTube Data API`, `Sentence Transformers`, `BERTopic`, `UMAP`, and `HDBSCAN`.
 
 ## Key Results
 

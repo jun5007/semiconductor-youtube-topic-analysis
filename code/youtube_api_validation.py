@@ -95,11 +95,12 @@ def sanitize_message(message: str, api_key: str) -> str:
 
 def api_get(endpoint: str, params: dict[str, Any], api_key: str, retries: int = 2) -> dict:
     safe_params = {key: value for key, value in params.items() if value is not None}
-    safe_params["key"] = api_key
     url = f"{API_BASE}/{endpoint}?{urlencode(safe_params)}"
     for attempt in range(retries + 1):
         try:
-            request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+            request = Request(url, headers={
+                "User-Agent": USER_AGENT, "Accept": "application/json", "X-goog-api-key": api_key,
+            })
             with urlopen(request, timeout=30) as response:
                 return json.loads(response.read().decode("utf-8"))
         except HTTPError as exc:

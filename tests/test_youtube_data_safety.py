@@ -123,3 +123,27 @@ def test_duplicate_normalization_ignores_case_html_entities_and_urls():
     first = youtube.normalize_for_duplicate("삼성전자 &amp; HBM https://example.com/video")
     second = youtube.normalize_for_duplicate("삼성전자 & HBM")
     assert first == second
+
+
+def test_api_key_is_sent_in_a_header_and_never_in_the_url(monkeypatch):
+    seen = []
+
+    class Response:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def read(self):
+            return b"{}"
+
+    def fake_urlopen(request, timeout):
+        seen.append(request)
+        return Response()
+
+    monkeypatch.setattr(youtube, "urlopen", fake_urlopen)
+    youtube.api_get("videos", {"part": "snippet"}, "synthetic-youtube-api-key")
+
+    assert "synthetic-youtube-api-key" not in seen[0].full_url
+    assert seen[0].get_header("X-goog-api-key") == "synthetic-youtube-api-key"

@@ -6,7 +6,7 @@
 
 **Quick links / 빠른 탐색:** [요약](#30초-요약) · [분석 과정](#분석-과정) · [결과](#주요-결과) · [실행](#실행-방법)
 
-순천향대학교 AI빅데이터학과 `LLM 과제 #2`로 수행한 텍스트 분석 프로젝트입니다. 공식 YouTube Data API v3로 수집한 삼성전자·SK하이닉스 관련 한국어 댓글을 전처리하고, Sentence Transformer·UMAP·HDBSCAN·BERTopic을 이용해 토픽을 구성했습니다. 이후 회사와 주가 흐름에 따라 나눈 네 시기별 토픽 비율을 비교하고, 오픈소스 LLM이 제안한 토픽 이름을 키워드와 대표 문서로 다시 검토했습니다.
+순천향대학교 AI빅데이터학과 `LLM 과제 #2`로 혼자 수행한 **개인 프로젝트**입니다. 공식 YouTube Data API v3로 수집한 삼성전자·SK하이닉스 관련 한국어 댓글을 전처리하고, Sentence Transformer·UMAP·HDBSCAN·BERTopic을 이용해 토픽을 구성했습니다. 이후 회사와 주가 흐름에 따라 나눈 네 시기별 토픽 비율을 비교하고, 오픈소스 LLM이 제안한 토픽 이름을 키워드와 대표 문서로 다시 검토했습니다.
 
 > 이 저장소용 정리본은 제출 프로젝트를 바탕으로 공개와 검토가 쉽도록 구성한 `PORTFOLIO_REFACTORED_VERSION`입니다. 원본 댓글과 주가 CSV는 재배포 조건 및 출처 확인 문제로 포함하지 않으며, 당시 제출본과 동일한 데이터 없이 결과를 완전히 재현할 수 있다고 주장하지 않습니다.
 
@@ -79,8 +79,6 @@
 - **Topic modeling:** BERTopic, UMAP, HDBSCAN, c-TF-IDF, KeyBERTInspired
 - **LLM-assisted labeling:** `Qwen/Qwen2.5-1.5B-Instruct` (후보 선택용, 사람의 최종 검토 포함)
 - **Visualization:** Matplotlib, Seaborn, Plotly
-
-프로필에 표시할 핵심 기술은 `Python`, `YouTube Data API`, `Sentence Transformers`, `BERTopic`, `UMAP`, `HDBSCAN`을 권장합니다.
 
 ## 주요 결과
 
