@@ -18,6 +18,10 @@ This **individual project** was completed for LLM Assignment #2 in the Departmen
 
 Shares use comments assigned to non-outlier topics. Concurrent topic and price changes do not establish causality.
 
+## My Contribution
+
+I completed this course assignment on my own. I set the research question and four phases, collected and preprocessed the comments, compared eight configurations, selected the final model, and interpreted the results. I finalized all 26 topic labels myself after checking the LLM suggestions against keywords and representative comments. Claude was used to organize the public repository documentation.
+
 ## Problem and Assignment Goal
 
 The assignment required collecting at least 1,000 Korean social-media texts and building a pipeline that could uncover and interpret latent topics through:
@@ -56,6 +60,16 @@ The primary fields were `company`, `phase`, `video_id`, `comment_id`, `comment_t
 - See [`data/README.md`](./data/README.md) for the input schema and preparation notes.
 
 ## Analysis Workflow
+
+```mermaid
+flowchart LR
+  A["YouTube Data API<br/>7,296 comments"] --> B["Preprocessing<br/>4,826 comments"]
+  B --> C["Sentence embeddings<br/>ko-sroberta"]
+  C --> D["UMAP + HDBSCAN<br/>8 settings compared"]
+  D --> E["BERTopic<br/>26 topics"]
+  E --> F["LLM label candidates<br/>finalized by hand"]
+  F --> G["Company × phase comparison"]
+```
 
 1. Collected candidate videos by company, query, and phase and reviewed their relevance.
 2. Collected top-level comments and assigned each comment to one of four phases by publication date.
@@ -152,6 +166,15 @@ jupyter notebook notebooks/analysis.ipynb
 
 To collect current YouTube data, set `YOUTUBE_API_KEY` in `.env`. Because the public package does not include the historical raw comments or candidate-video log, prepare inputs using the schemas in [`data/README.md`](./data/README.md) or run and adapt the collection code for current API results. YouTube search results and comments change over time, so exact reproduction of the historical snapshot is not guaranteed.
 
+## Tests
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m pytest -q
+```
+
+The tests cover time-zone conversion, phase boundaries, video relevance, and comment quality, promotion, and duplicate handling. They also check that the API key does not appear in error messages or URLs. No external API is called, and GitHub Actions runs them automatically. Topic-model training and result reproduction are not tested.
+
 ## Project Structure
 
 ```text
@@ -171,6 +194,10 @@ To collect current YouTube data, set `YOUTUBE_API_KEY` in `.env`. Because the pu
 ```
 
 The original submitted notebook, report, comment CSV files, and stock CSV files remain preserved locally and were not deleted.
+
+## Terms of Use
+
+No open-source license has been selected. YouTube data are subject to YouTube API policies, and the models and libraries used follow their own licenses.
 
 ## References
 
