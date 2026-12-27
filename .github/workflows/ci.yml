@@ -11,6 +11,18 @@ permissions:
   contents: read
 
 jobs:
+  credential-history:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/check_credential_history.py
+      - run: python -m unittest discover -s tests -p test_credential_history.py -v
   tests:
     name: Python ${{ matrix.python-version }}
     runs-on: ubuntu-latest
