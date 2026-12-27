@@ -175,6 +175,8 @@ python -m pytest -q
 
 The tests cover time-zone conversion, phase boundaries, video relevance, and comment quality, promotion, and duplicate handling. They also check that the API key does not appear in error messages or URLs. No external API is called, and GitHub Actions runs them automatically. Topic-model training and result reproduction are not tested.
 
+`python scripts/check_credential_history.py` scans unique Git blobs reachable from all refs and HEAD in the current clone for Google API key-shaped strings. It fails without printing values or paths, rejects shallow clones, and runs in CI with full-history checkout. It does not verify key revocation, other credential types, or inaccessible remote refs.
+
 ## Project Structure
 
 ```text

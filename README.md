@@ -179,6 +179,8 @@ python -m pytest -q
 
 시간대 변환, 시기 구분, 영상 관련성, 댓글 품질·광고·중복 처리를 확인합니다. API 키가 오류 문구나 주소에 드러나지 않는지도 검사합니다. 외부 API는 호출하지 않으며 GitHub Actions에서 자동으로 실행됩니다. 토픽 모델 학습과 결과 재현은 검사하지 않습니다.
 
+추가로 `python scripts/check_credential_history.py`는 현재 복제본의 모든 도달 가능한 Git ref와 HEAD에서 고유 blob을 읽어 Google API 키 형식을 검사합니다. 검출 시 값과 파일 경로를 출력하지 않고 실패합니다. shallow clone은 거부합니다. CI는 전체 이력을 가져와 실행하며, 이 검사는 키의 유효성·폐기 상태나 다른 종류의 비밀정보, 접근할 수 없는 원격 ref까지 보장하지 않습니다.
+
 ## 프로젝트 구조
 
 ```text
